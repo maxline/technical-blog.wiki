@@ -1,0 +1,1 @@
+Just an example of WIKI page.
